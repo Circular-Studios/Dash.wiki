@@ -4,4 +4,4 @@ If you're just looking to find out whether a feature is likely to end up in core
 
 ## Milestone 1 - 0.1.0
 
-The goal of this milestone is to be stable enough for game developers to begin creating a game using the engine. It will not be feature-complete by a long shot, but Dash should be capable of running scripts and loading objects.
+The goal of this milestone is to be stable enough for game developers to begin creating a game using the engine. It will not be feature-complete by a long shot, but Dash should be capable of running script, loading objects, and rendering them.
