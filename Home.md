@@ -1,6 +1,7 @@
-Welcome to the Dvelop wiki!
+Welcome to the Dash wiki!
 
-#### [Roadmap](https://github.com/TryGhost/Ghost/wiki/Roadmap)
+#### [Roadmap](https://github.com/Circular-Studios/Dash/wiki/Roadmap)
+#### [Planned Features](https://github.com/Circular-Studios/Dash/wiki/Planned-Features)
 
 ### For Game Developers
 
