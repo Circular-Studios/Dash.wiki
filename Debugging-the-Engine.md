@@ -1,6 +1,6 @@
 ### Debugging on Windows
 
-Make sure you have followed the instructions for [setting up your environment](https://github.com/ColdenCullen/Dvelop/wiki/Setting-Up-Your-Environment-(Engine\)).
+Make sure you have followed the instructions for [setting up your environment](https://github.com/Circular-Studios/Dash/wiki/Setting-Up-Your-Environment-(Engine\)).
 
 From your [command prompt of choice](http://bliker.github.io/cmder/), in the folder of the engine (or the test game), run the following:
 ```
