@@ -1,3 +1,5 @@
+The following features are presented in no particular order, nor are they exhaustive.
+
 ## Audio
 
 Dash will support audio.
@@ -23,6 +25,10 @@ Dash will support animation via .fbx files.
 * Normal maps
 * Specular maps
 * Bump maps
+
+## Physics
+
+Dash will use [Bullet](http://bulletphysics.org/) for physics. 
 
 ## Particles
 
