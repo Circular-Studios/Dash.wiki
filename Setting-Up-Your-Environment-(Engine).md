@@ -11,7 +11,15 @@
 ### Setting up the Environment
 
 1. Clone this repository, somewhere (anywhere, really).
+2. Open your command prompt, and run `dub add-local /path/to/repo ~master`. This lets dub look for dependencies in this folder.
+3. Open your command prompt to the `Game` folder.
+4. To run the game, from the command prompt, run `dub`.
+5. To debug the game or engine, see [the article on debugging](https://github.com/ColdenCullen/Dvelop/wiki/Debugging-Your-Game).
+
+### Setting up the Environment (in the labs)
+1. Clone this repository, somewhere (anywhere, really).
 2. If on windows, run Dash\Game\setup-windows.bat
+3. From the command prompt window you will be using, run `/path/to/D/dmd2vars.bat`.
 3. Open your command prompt, and run `dub add-local /path/to/repo ~master`. This lets dub look for dependencies in this folder.
 4. Open your command prompt to the `Game` folder.
 5. To run the game, from the command prompt, run `dub`.
