@@ -46,4 +46,7 @@ Deferred rendering at its core should require about 2-3 textures depending on ef
 
 ### Additional Considerations:
 •	To convert Depth into screen space, you’ll need the inverse of the ViewProjection matrix
+
 •	I never got to doing point/spot lights with this, so there might be a handful of things I’m missing that we need for those
+
+•	The deferred rendering textures need to be resized to match the window size if the window changes.
