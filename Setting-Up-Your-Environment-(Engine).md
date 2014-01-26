@@ -3,7 +3,7 @@
 ### Prerequisites
 
 * [dmd 2.064.2](http://dlang.org/download.html)
-* [VisualD](http://rainers.github.io/visuald/visuald/StartPage.html) if you plan to use Visual Studio (comes with dmd)
+* [VisualD](http://rainers.github.io/visuald/visuald/StartPage.html) if you plan to use Visual Studio (this is included with dmd)
 * [dub](http://code.dlang.org/download)
 * A command prompt ([cmder](http://bliker.github.io/cmder/) is a good terminal for Windows)
 * [git](http://git-scm.com/)
