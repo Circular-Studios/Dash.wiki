@@ -2,6 +2,19 @@ The Roadmap aims to set out when certain features will appear. It is fuzzy and m
 
 If you're just looking to find out whether a feature is likely to end up in core or not, then take a look at the [planned features](#) page. It's just a list, but we're adding more detail to it as we go.
 
+## Milestone 2 - 0.2.0
+
+
+
+## Milestone 3 - 0.3.0
+
+
+
+## Milestone 4 - 0.4.0
+
+
+# Completed Milestones
+
 ## Milestone 1 - 0.1.0
 
 The goal of this milestone is to be stable enough for game developers to begin creating a game using the engine. It will not be feature-complete by a long shot, but Dash should be capable of running script, loading objects, and rendering them.
