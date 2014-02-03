@@ -30,6 +30,12 @@ Dash will support animation via .fbx files.
 
 Dash will use [Bullet](http://bulletphysics.org/) for physics. 
 
-## Particles
+## UI
+
+* In-engine text debugging
+     * Text displays relative to objects in 3D space
+* What framework are we using? Awesomium?
+
+## Particles (?)
 
 I'm not sure what particles will entail yet.
