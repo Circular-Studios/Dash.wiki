@@ -162,12 +162,12 @@ Exceptions should be used when the error results in the application closing, but
 `static assert()` may be used when the issue is template-based and can be caught at compile time.
 
 
-### DOCUMENTATION
+### Documentation
 
 Document all methods using [DLang documentation comments](http://dlang.org/ddoc.html).
 
 
-### CLASSES
+### Classes
 
 Class names start with an upper case and each successive word starts with an upper case.
 
