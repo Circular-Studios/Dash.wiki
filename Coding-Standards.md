@@ -29,6 +29,15 @@ else
 }
 ```
 
+##### Array initialization
+Arrays should be inititialized using prefix notation. Meaning use this:
+```
+int[] foo;
+```
+and not:
+```
+int bar[];
+
 ##### Parenthesized expressions
 Pad parenthesized expressions with spaces
 
