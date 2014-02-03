@@ -1,6 +1,6 @@
 (This page is currently a work in progress)
 
-### GENERAL
+### Spacing
 
 Use real tabs that equal 4 spaces. Do not tab with spaces.
 
@@ -61,7 +61,7 @@ Instead of
 x = (y * 0.5f);
 ```
 
-
+### Floating point Precision
 Use precision specification for floating point values unless there is an explicit need for a double.
 
 ```
@@ -89,7 +89,7 @@ Instead of
 float f = 1.f;
 ```
 
-
+### Naming Conventions
 Function names start with a lower case.
 
 ```
