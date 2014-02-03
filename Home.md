@@ -11,7 +11,7 @@ Welcome to the Dash wiki!
 * Example art workflow
 * Example programming workflow
 * Using networking in a game
-* [API Documentation](http://coldencullen.github.io/Dvelop/)
+* [API Documentation](https://coldencullen.github.io/Dvelop/)
 
 ### How do I start contributing?
 
