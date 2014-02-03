@@ -12,6 +12,7 @@ The game team will hit the engine like a train with no brakes.
 
 ## Milestone 4 - 0.4.0
 
+This build is going to GDC. This better be good.
 
 # Completed Milestones
 
