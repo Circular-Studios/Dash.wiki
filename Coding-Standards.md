@@ -212,7 +212,7 @@ class Vector3
 ```
 
 
-Ord34ing of class variables and methods should be as follows:
+Ordering of class variables and methods should be as follows:
 
 1. static members
 2. public variables
