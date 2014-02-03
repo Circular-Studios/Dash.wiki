@@ -4,11 +4,11 @@ If you're just looking to find out whether a feature is likely to end up in core
 
 ## Milestone 2 - 0.2.0
 
-
+The engine team has the wonderful opportunity to develop features for two weeks without requests from the game team.
 
 ## Milestone 3 - 0.3.0
 
-
+The game team will hit the engine like a train with no brakes.
 
 ## Milestone 4 - 0.4.0
 
