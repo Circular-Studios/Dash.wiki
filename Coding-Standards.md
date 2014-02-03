@@ -2,8 +2,10 @@
 
 ### Spacing
 
+##### Tabs
 Use real tabs that equal 4 spaces. Do not tab with spaces.
 
+##### Braces
 Put braces on the next line, everywhere (if, else, functions, structures, class definitions, etc.)
 
 ```
@@ -27,7 +29,7 @@ else
 }
 ```
 
-
+##### Parenthesized expressions
 Pad parenthesized expressions with spaces
 
 ```
@@ -61,7 +63,7 @@ Instead of
 x = (y * 0.5f);
 ```
 
-### Floating point Precision
+### Floating Point Precision
 Use precision specification for floating point values unless there is an explicit need for a double.
 
 ```
@@ -90,6 +92,7 @@ float f = 1.f;
 ```
 
 ### Naming Conventions
+##### Functions
 Function names start with a lower case.
 
 ```
@@ -103,7 +106,7 @@ In multi-word function names each word starts with an upper case, except for the
 void fhisFunctionDoesSomething( void );
 ```
 
-
+##### Variables
 Variable names start with a lower case character.
 
 ```
@@ -118,20 +121,20 @@ float maxDistanceFromPlane;
 ```
 
 
-Typedef names use the same naming convention as types.
-
-```
-alias FileHandle int;
-```
-
-
+##### Structs and Classes
 Struct and class names should be pascal cased.
 
 ```
 struct RenderEntity;
 ```
 
+Aliased types use the same naming convention.
 
+```
+alias FileHandle int;
+```
+
+##### Enums
 Enum names use the same naming convention as Classes. The enum constants should be pascal cased.
 
 ```
@@ -144,7 +147,7 @@ enum Contact
 };
 ```
 
-
+### Const and Immutable
 Use `const` and `immutable` as much as possible.
 
 Use:
