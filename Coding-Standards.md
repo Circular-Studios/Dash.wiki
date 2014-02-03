@@ -37,6 +37,7 @@ int[] foo;
 and not:
 ```
 int bar[];
+```
 
 ##### Parenthesized expressions
 Pad parenthesized expressions with spaces
