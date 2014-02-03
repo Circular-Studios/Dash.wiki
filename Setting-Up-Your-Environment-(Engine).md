@@ -16,7 +16,7 @@
 4. To run the game, from the command prompt, run `dub`.
 5. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
 
-### Setting up the Environment (in the labs)
+### Setting up the Environment (in the IGM labs)
 1. Clone this repository, somewhere (anywhere, really).
 2. If on windows, run Dash\Game\setup-windows.bat
 3. From the command prompt window you will be using, run `/path/to/D/dmd2vars.bat`.
