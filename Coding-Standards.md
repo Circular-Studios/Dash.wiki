@@ -253,6 +253,19 @@ Anim a = getAnim( 0 );
 
 This could be meant as a call to get a random animation, but the compiler would interpret it as a call to get one by index.
 
+### Array Declarations
+
+Note that although all of these are the same:
+```
+// array of 3 arrays of 4 ints each
+int[4][3] b;
+int[4] b[3];
+int b[3][4];
+```
+We are only using this style:
+```
+int[4][3] b;
+```
 
 ### FILE NAMES
 
