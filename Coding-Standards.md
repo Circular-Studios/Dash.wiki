@@ -262,7 +262,7 @@ int[4][3] b;
 int[4] b[3];
 int b[3][4];
 ```
-We are only using this style:
+Please only use this style:
 ```
 int[4][3] b;
 ```
