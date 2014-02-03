@@ -270,7 +270,7 @@ Please only use this style:
 int[4][3] b;
 ```
 
-### FILE NAMES
+### File Names
 
 Each class should be in a seperate source file unless it makes sense to group several smaller classes.
 The file name should be the same as the name of the class, but in lower case.
