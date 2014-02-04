@@ -11,16 +11,14 @@
 ### Setting up the Environment
 
 1. Clone this repository, somewhere (anywhere, really).
-2. Open your command prompt, and run `dub add-local /path/to/repo ~master`. This lets dub look for dependencies in this folder.
-3. Open your command prompt to the `Game` folder.
-4. To run the game, from the command prompt, run `dub`.
-5. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
+2. Open your command prompt to the `Game` folder.
+3. To run the game, from the command prompt, run `dub`.
+4. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
 
 ### Setting up the Environment (in the IGM labs)
 1. Clone this repository, somewhere (anywhere, really).
 2. If on Windows, run `Dash\Game\setup-windows.bat`.
 3. From the command prompt window you will be using, run `/path/to/D/dmd2vars.bat`.
-4. Open your command prompt, and run `dub add-local /path/to/repo ~master`. This lets dub look for dependencies in this folder.
-5. Open your command prompt to the `Game` folder.
-6. To run the game, from the command prompt, run `dub`.
-7. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
+4. Open your command prompt to the `Game` folder.
+5. To run the game, from the command prompt, run `dub`.
+6. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
