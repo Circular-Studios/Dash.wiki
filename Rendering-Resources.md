@@ -6,4 +6,9 @@
 
 ### Deferred Rendering
 
-### Lighting
+### Lighting/Shadow Volumes
+
+* http://gamedevcoder.wordpress.com/2011/04/11/light-pre-pass-vs-deferred-renderer-part-1/
+* http://gameangst.com/?p=141
+* http://gameangst.com/?p=167
+* http://www.angelfire.com/games5/duktroa/RealTimeShadowTutorial.htm
