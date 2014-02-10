@@ -10,6 +10,7 @@
 
 ### Lighting/Shadow Volumes
 
+* http://en.wikipedia.org/wiki/Shadow_volume
 * http://gameangst.com/?p=141
 * http://gameangst.com/?p=167
 * http://www.angelfire.com/games5/duktroa/RealTimeShadowTutorial.htm
