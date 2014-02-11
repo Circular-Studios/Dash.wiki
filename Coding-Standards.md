@@ -1,4 +1,5 @@
 (This page is currently a work in progress)
+## D:
 
 ### Spacing
 
@@ -294,3 +295,29 @@ files:
 ```
 winding.d
 ```
+
+## GLSL:
+
+Where this and the D standards conflict, choose these when writing GLSL.  Otherwise, maintain the same standards as in the D standards
+
+### Naming Conventions
+
+#### Variables
+
+##### Input & Output Variables
+
+Any variables which are passed into a shader, or between shaders, should specify the shader stage where the variables come _in_ by the first letter of the shader stage.  Example:
+
+```
+//vertex shader
+in vec3 vPosition_m;
+out vec3 fPosition_w; //f, because this will be an input for the fragment shader
+```
+
+Variables should also contain a suffix to represent the coordinate space of the variable, such as world space, view space, or screen space, with the following suffixes:
+
+* Model space: ` _m `
+* Tangent space: ` _t `
+* World space: ` _w `
+* View space: ` _v `
+* Screen space: ` _s `
