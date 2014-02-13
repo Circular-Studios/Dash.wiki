@@ -19,3 +19,7 @@
 * [Git workflow](https://github.com/Circular-Studios/Dash/wiki/Development-Workflow) (also [this one](http://nvie.com/posts/a-successful-git-branching-model/) and [this one](https://github.com/TryGhost/Ghost/wiki/Git-workflow))
 * Design Philosophy ([example](https://github.com/TryGhost/Ghost/wiki/Tech-architecture-vision))
 * [Other Practices](https://github.com/Circular-Studios/Dash/wiki/Development-Workflow)
+
+### Other important information about the engine
+
+* [Misc.](https://github.com/Circular-Studios/Dash/wiki/Misc.)
