@@ -24,7 +24,6 @@ Dash will support animation via .fbx files.
 
 * Normal maps
 * Specular maps
-* Bump maps
 
 ## Physics
 
