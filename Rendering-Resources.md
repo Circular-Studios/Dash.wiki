@@ -11,6 +11,7 @@
 
 ### Lighting/Shadow Volumes
 
+* http://www.realtimerendering.com/blog/deferred-lighting-approaches/
 * http://en.wikipedia.org/wiki/Shadow_volume
 * http://gameangst.com/?p=141
 * http://gameangst.com/?p=167
