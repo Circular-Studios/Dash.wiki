@@ -16,7 +16,7 @@
 5. To run the game, from the command prompt, run `dub`.
 6. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
 
-### Setting up the Environment (in the IGM labs)
+### Setting up the Environment (in the RIT IGM labs)
 1. Clone this repository, somewhere (anywhere, really). Cloning with command line? Run `git submodule update --init` after cloning.
 2. From inside the Dash folder, run `dub add-local . ~master` from cmd.
 3. Clone the [Sample Game](https://github.com/Circular-Studios/Sample-Dash-Game).
