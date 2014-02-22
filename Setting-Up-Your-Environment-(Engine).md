@@ -1,5 +1,3 @@
-(This page is currently a work in progress)
-
 ### Prerequisites
 
 * [dmd 2.064.2](http://dlang.org/download.html) (This installer includes VisualD)
