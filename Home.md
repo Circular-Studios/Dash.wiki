@@ -2,6 +2,11 @@
 #### [Planned Features](https://github.com/Circular-Studios/Dash/wiki/Planned-Features)
 #### [Engine History](https://github.com/Circular-Studios/Dash/wiki/Engine-History)
 
+### Quick Start
+
+* [Setting Up Your Environment](https://github.com/Circular-Studios/Dash/wiki/Setting-Up-Your-Environment-(Engine))
+* [Debugging the Engine](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine)
+
 ### For Game Developers
 
 * Starting a game
@@ -13,8 +18,6 @@
 
 ### How do I start contributing?
 
-* [Setting Up Your Environment](https://github.com/Circular-Studios/Dash/wiki/Setting-Up-Your-Environment-(Engine))
-* [Debugging the Engine](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine)
 * [Coding Standards](https://github.com/Circular-Studios/Dash/wiki/Coding-Standards)
 * [Git workflow](https://github.com/Circular-Studios/Dash/wiki/Development-Workflow) (also [this one](http://nvie.com/posts/a-successful-git-branching-model/) and [this one](https://github.com/TryGhost/Ghost/wiki/Git-workflow))
 * Design Philosophy ([example](https://github.com/TryGhost/Ghost/wiki/Tech-architecture-vision))
