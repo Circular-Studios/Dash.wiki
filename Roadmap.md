@@ -4,7 +4,9 @@ If you're just looking to find out whether a feature is likely to end up in core
 
 ## Milestone 3 - 0.3.0
 
-The game team will hit the engine like a train with no brakes.
+* Point Lights
+* Awesomium Integration
+* Basic Animation Support
 
 ## Milestone 4 - 0.4.0
 
