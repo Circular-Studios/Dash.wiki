@@ -1,6 +1,6 @@
 The Roadmap aims to set out when certain features will appear. It is fuzzy and maybe not always up-to-date, but it should give you a rough outline of Dash going forward. For a more up-to-date snapshot, look at the issues & milestones.
 
-If you're just looking to find out whether a feature is likely to end up in core or not, then take a look at the [planned features](#) page. It's just a list, but we're adding more detail to it as we go.
+If you're just looking to find out whether a feature is likely to end up in core or not, then take a look at the [planned features](https://github.com/Circular-Studios/Dash/wiki/Planned-Features) page. It's just a list, but we're adding more detail to it as we go.
 
 ## Milestone 3 - 0.3.0
 
