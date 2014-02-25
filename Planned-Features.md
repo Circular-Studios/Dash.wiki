@@ -27,14 +27,15 @@ Dash will support animation via .fbx files.
 
 ## Physics
 
-Dash will use [Bullet](http://bulletphysics.org/) for physics. 
+Our team has previous experience with [Bullet Physics](http://bulletphysics.org/), but have no current plans to bind the Bullet library to D.
 
 ## UI
 
+Dash will feature UI support through Awesomium initially, but we plan to switch to [libRocket](http://librocket.com/) in the future.
+
 * In-engine text debugging
      * Text displays relative to objects in 3D space
-* What framework are we using? Awesomium?
 
-## Particles (?)
+## Particles 
 
-I'm not sure what particles will entail yet.
+We have no current plans to integrate a particle system, but it is something we would like to look into.
