@@ -23,3 +23,15 @@
 6. Open your command prompt to the `Sample-Dash-Game` folder.
 7. To run the game, from the command prompt, run `dub`.
 8. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
+
+### Setting up Environment Variables ( Not RIT IGM labs )
+
+In order to run dub and dmd, you need certain environment variables set. To use various IDEs, such as Xamarin/MonoD, you'll need these variables set on a global scale. If you are on a computer that doesn't reset overnight, you can make sure these variables are permanently set.  Steps:
+
+* Go to System (Control Panel, or Windows+X > System)
+* Advanced system settings
+* Environment Variables
+* Under "System Variables" scroll down and find one called Path (may be in all caps)
+* Select Path and then click Edit
+* In the Variable value box, add (**do not delete existing values**) `C:\D\dmd2\windows\bin;C:\Program Files (x86)\dub;` to the end.
+* Note: The paths to add may change depending on where you install dmd and dub. Please note that the paths you are adding are to the **folders** where dmd.exe and dub.exe are located.  They should not include the exe's
