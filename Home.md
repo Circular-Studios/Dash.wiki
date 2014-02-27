@@ -23,6 +23,12 @@
 * Design Philosophy ([example](https://github.com/TryGhost/Ghost/wiki/Tech-architecture-vision))
 * [Other Practices](https://github.com/Circular-Studios/Dash/wiki/Development-Workflow)
 
+### Developer Resources
+
+* [Rendering Resources](https://github.com/Circular-Studios/Dash/wiki/Rendering-Resources)
+* [Deferred Rendering Intro](https://github.com/Circular-Studios/Dash/wiki/Deferred-Rendering-Basics)
+* [Concurrency Reading List](https://github.com/Circular-Studios/Dash/wiki/Concurrency-Reading-List)
+
 ### Other important information about the engine
 
 * [Misc.](https://github.com/Circular-Studios/Dash/wiki/Misc.)
