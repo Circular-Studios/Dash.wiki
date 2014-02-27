@@ -1,0 +1,5 @@
+* [Concurrency in the D Programming Language](http://www.informit.com/articles/article.aspx?p=1609144)
+* [Threading 3D Game Engine Basics](http://www.gamasutra.com/view/feature/2463/threading_3d_game_engine_basics.php)
+* [Designing the Framework of a Parallel Game Engine](http://software.intel.com/sites/default/files/Designing_a_Parallel_Game_Engine.pdf)
+* [An Introduction to Lock-Free Programming](http://preshing.com/20120612/an-introduction-to-lock-free-programming/)
+* [Lockless Programming Considerations for Xbox 360 and Microsoft Windows](http://msdn.microsoft.com/en-us/library/windows/desktop/ee418650(v=vs.85).aspx)
