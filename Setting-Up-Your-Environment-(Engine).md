@@ -28,7 +28,7 @@
 
 In order to run dub and dmd, you need certain environment variables set. To use various IDEs, such as Xamarin/MonoD, you'll need these variables set on a global scale. If you are on a computer that doesn't reset overnight, you can make sure these variables are permanently set.  Steps:
 
-* Go to System (Control Panel, or Windows+X > System)
+* Go to System (Control Panel, or Windows+Break)
 * Advanced system settings
 * Environment Variables
 * Under "System Variables" scroll down and find one called Path (may be in all caps)
