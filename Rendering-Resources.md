@@ -18,3 +18,7 @@
 * http://gameangst.com/?p=167
 * http://www.angelfire.com/games5/duktroa/RealTimeShadowTutorial.htm
 * [Point Lights](http://imdoingitwrong.wordpress.com/2011/01/31/light-attenuation/)
+
+### Miscellaneous
+
+* [OpenGL coordinates](http://www.opengl.org/archives/resources/faq/technical/transformations.htm)
