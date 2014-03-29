@@ -3,8 +3,8 @@
 
 ### Spacing
 
-##### Tabs
-Use real tabs that equal 4 spaces. Do not tab with spaces.
+##### Spaces
+Use 4 spaces for indentation. Do not use hardware tabs.
 
 ##### Braces
 Put braces on the next line, everywhere (if, else, functions, structures, class definitions, etc.)
