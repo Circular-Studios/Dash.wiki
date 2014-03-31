@@ -1,16 +1,26 @@
-The Roadmap aims to set out when certain features will appear. It is fuzzy and maybe not always up-to-date, but it should give you a rough outline of Dash going forward. For a more up-to-date snapshot, look at the issues & milestones.
+This Roadmap is our timeframe for when certain features will appear. This is our general plan and it should give you a rough outline of Dash going forward. For an up-to-date snapshot, look at the issues & milestones.
 
-If you're just looking to find out whether a feature is likely to end up in core or not, then take a look at the [planned features](https://github.com/Circular-Studios/Dash/wiki/Planned-Features) page. It's just a list, but we're adding more detail to it as we go.
+# Upcoming Milestones
 
-## Milestone 3 - 0.3.0
+## Milestone 6 - 0.6.0 - April 13, 2014
 
-* Point Lights
-* Awesomium Integration
-* Basic Animation Support
+Milestone 6 is our last major feature push before Imagine RIT and the end of the semester.
 
-## Milestone 4 - 0.4.0
+* Finish Awesomium Implementation (for Windows)
+* Begin CEF Implementation
+* Integrate Speed into Dash
+* Convert Animation to Shared
+* Replace GOC with Scenes
+* Graphics Improvements (Transparency, Shadows, misc. fixes)
 
-This build is going to GDC. This better be good.
+## Milestone 7 - 0.7.0 - April 27, 2014
+
+Milestone 7 is our last milestone before Imagine RIT. We will be working with the game team to smooth any rough edges and fix bugs. We will also improve and rewrite large portions of our Wiki and Documentation.
+
+* Wiki Improvements
+* Documentation Improvements
+* Bug fixes
+* Feature completion
 
 # Completed Milestones
 
@@ -21,3 +31,18 @@ The goal of this milestone is to be stable enough for game developers to begin c
 ## Milestone 2 - 0.2.0
 
 The engine team has the wonderful opportunity to develop features for two weeks without requests from the game team.
+
+## Milestone 3 - 0.3.0
+
+* Point Lights
+* Awesomium Integration
+* Basic Animation Support
+
+## Milestone 4 - 0.4.0
+
+* Vertical Slice
+
+## Milestone 5 - 0.5.0
+
+* Playtests
+* Bug Fixes
