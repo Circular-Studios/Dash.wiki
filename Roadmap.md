@@ -4,18 +4,18 @@ This Roadmap is our timeframe for when certain features will appear. This is our
 
 ## 0.6.0 - April 13, 2014
 
-Milestone 6 is our last major feature push before Imagine RIT and the end of the semester.
+Milestone 6 is our last major feature push before [Imagine RIT](http://www.rit.edu/imagine/) and the end of the semester.
 
 * Finish Awesomium Implementation (for Windows)
-* Begin CEF Implementation
-* Integrate Speed into Dash
+* Begin [CEF](https://code.google.com/p/chromiumembedded/) Implementation
+* Integrate [Speed](https://github.com/Circular-Studios/Speed) into Dash
 * Convert Animation to Shared
 * Replace GOC with Scenes
 * Graphics Improvements (Transparency, Shadows, misc. fixes)
 
 ## 0.7.0 - April 27, 2014
 
-Milestone 7 is our last milestone before Imagine RIT. We will be working with the game team to smooth any rough edges and fix bugs. We will also improve and rewrite large portions of our Wiki and Documentation.
+Milestone 7 is our last milestone before [Imagine RIT](http://www.rit.edu/imagine/). We will be working with the game team to smooth any rough edges and fix bugs. We will also improve and rewrite large portions of our Wiki and Documentation.
 
 * Wiki Improvements
 * Documentation Improvements
