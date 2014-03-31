@@ -2,7 +2,7 @@ This Roadmap is our timeframe for when certain features will appear. This is our
 
 # Upcoming Milestones
 
-## Milestone 6 - 0.6.0 - April 13, 2014
+## 0.6.0 - April 13, 2014
 
 Milestone 6 is our last major feature push before Imagine RIT and the end of the semester.
 
@@ -13,7 +13,7 @@ Milestone 6 is our last major feature push before Imagine RIT and the end of the
 * Replace GOC with Scenes
 * Graphics Improvements (Transparency, Shadows, misc. fixes)
 
-## Milestone 7 - 0.7.0 - April 27, 2014
+## 0.7.0 - April 27, 2014
 
 Milestone 7 is our last milestone before Imagine RIT. We will be working with the game team to smooth any rough edges and fix bugs. We will also improve and rewrite large portions of our Wiki and Documentation.
 
@@ -24,25 +24,25 @@ Milestone 7 is our last milestone before Imagine RIT. We will be working with th
 
 # Completed Milestones
 
-## Milestone 1 - 0.1.0
+## 0.1.0
 
 The goal of this milestone is to be stable enough for game developers to begin creating a game using the engine. It will not be feature-complete by a long shot, but Dash should be capable of running script, loading objects, and rendering them.
 
-## Milestone 2 - 0.2.0
+## 0.2.0
 
 The engine team has the wonderful opportunity to develop features for two weeks without requests from the game team.
 
-## Milestone 3 - 0.3.0
+## 0.3.0
 
 * Point Lights
 * Awesomium Integration
 * Basic Animation Support
 
-## Milestone 4 - 0.4.0
+## 0.4.0
 
 * Vertical Slice
 
-## Milestone 5 - 0.5.0
+## 0.5.0
 
 * Playtests
 * Bug Fixes
