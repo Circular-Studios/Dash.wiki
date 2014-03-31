@@ -1,4 +1,4 @@
-This Roadmap is our timeframe for when certain features will appear. This is our general plan and it should give you a rough outline of Dash going forward. For an up-to-date snapshot, look at the issues & milestones.
+This Roadmap is our timeframe for when certain features will appear. This is our general plan and it should give you a rough outline of Dash going forward. For an up-to-date snapshot, look at the [issues](https://github.com/Circular-Studios/Dash/issues?state=open) & [milestones](https://github.com/Circular-Studios/Dash/issues/milestones).
 
 # Upcoming Milestones
 
