@@ -1,4 +1,5 @@
 The following features are presented in no particular order, nor are they exhaustive.
+Items with strikethrough have been completed.  
 
 ## Audio
 
@@ -20,10 +21,17 @@ Dash will support animation via .fbx files.
     * Play/Pause/Reset
     * Jump to frame
 
-## Shaders
+## Graphic Enhancements
 
-* Normal maps
-* Specular maps
+* ~~Normal maps~~
+* ~~Specular maps~~
+* Transparent Objects
+* Shadow maps
+    * Cached shadow maps
+    * Cascaded shadow maps
+* 2D Pipeline
+* Physically based rendering
+* Draw immediate
 
 ## Physics
 
@@ -31,7 +39,7 @@ Our team has previous experience with [Bullet Physics](http://bulletphysics.org/
 
 ## UI
 
-Dash will feature UI support through Awesomium initially, but we plan to switch to [libRocket](http://librocket.com/) in the future.
+Dash will feature UI support through Awesomium initially, but we plan to switch to [Chromium Embedded Framework](http://code.google.com/p/chromiumembedded/) in the future.
 
 * In-engine text debugging
      * Text displays relative to objects in 3D space
