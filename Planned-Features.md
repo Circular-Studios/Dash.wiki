@@ -39,7 +39,7 @@ Our team has previous experience with [Bullet Physics](http://bulletphysics.org/
 
 ## UI
 
-Dash will feature UI support through Awesomium initially, but we plan to switch to [Chromium Embedded Framework](http://code.google.com/p/chromiumembedded/) in the future.
+Dash will feature UI support through Awesomium initially, but we plan to switch to [Chromium Embedded Framework](http://code.google.com/p/chromiumembedded/) in the future.  Another possibility is creating our own UI system, code named Dewey.  
 
 * In-engine text debugging
      * Text displays relative to objects in 3D space
