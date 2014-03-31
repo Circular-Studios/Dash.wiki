@@ -32,6 +32,7 @@ Dash will support animation via .fbx files.
 * 2D Pipeline
 * Physically based rendering
 * Draw immediate
+* Environment probes
 
 ## Physics
 
