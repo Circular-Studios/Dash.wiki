@@ -16,6 +16,13 @@
 * http://www.realtimerendering.com/blog/deferred-lighting-approaches/
 * [Point Lights](http://imdoingitwrong.wordpress.com/2011/01/31/light-attenuation/)
 
+### Coordinate Manipulations
+
+* [Reconstructing Position from Depth](http://mynameismjp.wordpress.com/2009/03/10/reconstructing-position-from-depth/)
+* [A related opinion/optimization plus info on linear depth](http://stackoverflow.com/questions/19712611/getting-eye-space-point-from-a-depth-texture)
+* [The monster thread about it](http://www.gamedev.net/topic/474166-reconstructing-pixel-3d-position-from-depth/?PageSize=25&WhichPage=1)
+* [Formula for linearizing depth from depth texture](http://www.ozone3d.net/blogs/lab/20090206/how-to-linearize-the-depth-value/)
+
 ### Miscellaneous
 
 * [OpenGL coordinates](http://www.opengl.org/archives/resources/faq/technical/transformations.htm)
