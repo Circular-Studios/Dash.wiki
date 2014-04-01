@@ -25,8 +25,8 @@ Dash will support animation via .fbx files.
 
 * ~~Normal maps~~
 * ~~Specular maps~~
-* Transparent Objects
-* Shadow maps
+* Transparent Objects - #81
+* Shadow maps - #82
     * Cached shadow maps
     * Cascaded shadow maps
 * 2D Pipeline
