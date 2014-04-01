@@ -21,6 +21,7 @@
 * [Reconstructing Position from Depth](http://mynameismjp.wordpress.com/2009/03/10/reconstructing-position-from-depth/)
 * [A related opinion/optimization plus info on linear depth](http://stackoverflow.com/questions/19712611/getting-eye-space-point-from-a-depth-texture)
 * [The monster thread about it](http://www.gamedev.net/topic/474166-reconstructing-pixel-3d-position-from-depth/?PageSize=25&WhichPage=1)
+* [Followup article in greater detail] (http://mynameismjp.wordpress.com/2010/09/05/position-from-depth-3/)
 * [Formula for linearizing depth from depth texture](http://www.ozone3d.net/blogs/lab/20090206/how-to-linearize-the-depth-value/)
 
 ### Miscellaneous
