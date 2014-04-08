@@ -15,6 +15,7 @@
 
 * http://www.realtimerendering.com/blog/deferred-lighting-approaches/
 * [Point Lights](http://imdoingitwrong.wordpress.com/2011/01/31/light-attenuation/)
+* [User friendly light attenuation](https://kookaburragamer.wordpress.com/2013/03/24/user-friendly-exponential-light-attenuation/)
 
 ### Coordinate Manipulations
 
