@@ -1,7 +1,7 @@
 The following features are presented in no particular order, nor are they exhaustive.
 Items with strikethrough have been completed.  
 
-# Planned Features:
+# Planned Features
 These are features that should be prioritized and will be included in the engine.
 
 ## Audio
