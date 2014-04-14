@@ -1,9 +1,10 @@
 The following features are presented in no particular order, nor are they exhaustive.
 Items with strikethrough have been completed.  
 
-## Audio
+# Planned Features:
+These are features that should be prioritized and will be included in the engine.
 
-Dash will support audio.
+## Audio
 
 * OpenAL support
 * Script controls
@@ -13,8 +14,6 @@ Dash will support audio.
 * File formats?
 
 ## Animation
-
-Dash will support animation via .fbx files. 
 
 * FBX format support
 * Script controls
@@ -48,3 +47,9 @@ Dash will feature UI support through Awesomium initially, but we plan to switch 
 ## Particles 
 
 We have no current plans to integrate a particle system, but it is something we would like to look into.
+
+# Wish-List
+These are features that someone has expressed an interest in and might be worked on.
+
+* a Scripting Language Interface
+* a [Marmalade](https://www.madewithmarmalade.com/) adapter
