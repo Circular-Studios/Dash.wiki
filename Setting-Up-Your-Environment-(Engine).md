@@ -14,6 +14,8 @@
 5. To run the game, from the command prompt, run `dub`.
 6. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
 
+* If you are running Linux, you need to disable the X11 optional field in the dub.json configuration file. X11 bindings are mandatory but can't be enabled by default for now due to dub-related issues.
+
 ### Setting up the Environment (in the RIT IGM labs)
 1. Clone this repository. Cloning with command line? Run `git submodule update --init` after cloning.
 2. From inside the Dash folder, run `dub add-local . ~master` from cmd.
