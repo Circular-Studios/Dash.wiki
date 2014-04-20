@@ -17,8 +17,8 @@ The following features are presented alphabetically. This list is not exhaustive
 
 ## Graphic Enhancements
 
-* Transparent Objects - #81
-* Shadow maps - #82
+* Transparent Objects - [#81](https://github.com/Circular-Studios/Dash/issues/81)
+* Shadow maps - [#82](https://github.com/Circular-Studios/Dash/issues/82)
     * Cached shadow maps
     * Cascaded shadow maps
 * 2D Pipeline
