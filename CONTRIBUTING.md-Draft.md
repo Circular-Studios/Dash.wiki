@@ -1,6 +1,6 @@
 # Contributing to Dash
 
-First of all, thanks for choosing Dash! We really hope you enjoy your time working with our engine.
+First of all, thanks for choosing Dash! We really hope you enjoy your time working with our engine. To get setup with the engine, see our page on [setting up your environment](Setting-Up-Your-Environment-(Engine)).
 
 ## Communication
 
