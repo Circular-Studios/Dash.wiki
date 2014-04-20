@@ -15,7 +15,7 @@ Milestones are collections of issues, that, upon completion, will result in a ne
 
 Titles of pull requests should be formatted in the following fashion:
 ```
-[Type]: [Name]
+Type: Name
 ```
 So that a feature addition for adding support for DLL loading would look like this:
 ```
