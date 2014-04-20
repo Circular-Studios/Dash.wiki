@@ -1,5 +1,5 @@
 (This page is currently a work in progress)
-## D:
+## D
 
 ### Spacing
 
