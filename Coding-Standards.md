@@ -296,7 +296,7 @@ files:
 winding.d
 ```
 
-## GLSL:
+## GLSL
 
 Where this and the D standards conflict, choose these when writing GLSL.  Otherwise, maintain the same standards as in the D standards
 
