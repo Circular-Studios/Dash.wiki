@@ -14,13 +14,23 @@
 5. To run the game, from the command prompt, run `dub`.
 6. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
 
-* If you are running Linux, you need to disable the X11 optional field in the dub.json configuration file. X11 bindings are mandatory but can't be enabled by default for now due to dub-related issues.
+If you are running Linux:
+* Manually install the X11 binding with `dub fetch x11`. X11 bindings are mandatory but can't be enabled by default for now due to dub-related issues.
+* Using your distro's package manager, install `libfreeimage-dev` and `libjpeg62-dev`.
 
 ### Setting up the Environment (in the RIT IGM labs)
 1. Clone this repository. Cloning with command line? Run `git submodule update --init` after cloning.
 2. From inside the Dash folder, run `dub add-local . ~master` from cmd.
 3. Clone the [Sample Game](https://github.com/Circular-Studios/Sample-Dash-Game).
-4. If on Windows, run `Dash\setup-windows.bat`.
+4. If on Windows, run the following commands:
+```
+dub fetch --local derelict-util --version=1.0.0
+dub fetch --local derelict-gl3 --version=~master
+dub fetch --local derelict-fi --version=~master
+dub fetch --local derelict-assimp3 --version=~master
+dub fetch --local dyaml --version=~master
+dub fetch --local gl3n-shared --version=~master
+```
 5. From the command prompt window you will be using, run `/path/to/D/dmd2vars.bat`.
 6. Open your command prompt to the `Sample-Dash-Game` folder.
 7. To run the game, from the command prompt, run `dub`.
