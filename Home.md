@@ -1,5 +1,5 @@
 #### [Roadmap](https://github.com/Circular-Studios/Dash/wiki/Roadmap)
-#### [Planned Features](https://github.com/Circular-Studios/Dash/wiki/Planned-Features)
+#### [Planned Features](https://github.com/Circular-Studios/Dash/wiki/Planned-Features-&-Wish-List)
 #### [Engine History](https://github.com/Circular-Studios/Dash/wiki/Engine-History)
 
 ### Quick Start
