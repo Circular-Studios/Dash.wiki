@@ -8,7 +8,7 @@ Most communication takes place as comments in issues and pull requests. When mor
 
 ## Coding Standards
 
-We here at Circular Studios loosely follow the [Official D Style](http://dlang.org/dstyle.html), however we do have some more specialized coding standards that you can read about [here](https://github.com/Circular-Studios/Dash/wiki/Coding-Standards)
+We here at Circular Studios loosely follow the [Official D Style](http://dlang.org/dstyle.html), however we do have some more specialized coding standards that you can read about [here](https://github.com/Circular-Studios/Dash/wiki/Coding-Standards).
 
 ## Git Workflow
 
