@@ -14,7 +14,7 @@ We here at Circular Studios loosely follow the [Official D Style](http://dlang.o
 
 Dash uses [Git Flow](http://nvie.com/posts/a-successful-git-branching-model/) as its branching model.
 
-We use [semantic versioning](http://semver.org/). Each minor version gets a milestone, and release branches for them start whenever the milestone is complete. They are merged to master after receiving positive feedback from the game team, or one week later at the latest. Patch versions are only created though hotfix branches, which do not need pull requests.
+We use [semantic versioning](http://semver.org/). Each minor version gets a milestone, and release branches for them start when the milestone is complete. They are merged to master after receiving positive feedback from the game team, or one week later at the latest. Patch versions are only created though hotfix branches, which do not need pull requests.
 
 All major features or enhancements being added are done on feature branches, then merged to develop through Pull Requests. Pull requests should be named as `Type: Name`, where `Type` could be `Feature`, `Refactor`, `Cleanup`, etc.
 
