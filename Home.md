@@ -10,7 +10,7 @@
 
 ### For Game Developers
 
-See our [readme.io page](http://dash.circularstudios.com/).
+* [readme.io](http://dash.circularstudios.com/) documentation
 
 ### How do I start contributing?
 
