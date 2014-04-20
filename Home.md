@@ -1,11 +1,10 @@
-#### [Roadmap](https://github.com/Circular-Studios/Dash/wiki/Roadmap)
-#### [Planned Features](https://github.com/Circular-Studios/Dash/wiki/Planned-Features-&-Wish-List)
-#### [Engine History](https://github.com/Circular-Studios/Dash/wiki/Engine-History)
+#### [Roadmap](Roadmap)
+#### [Planned Features](Planned-Features)
+#### [Engine History](Engine-History)
 
 ### Quick Start
 
-* [Setting Up Your Environment](https://github.com/Circular-Studios/Dash/wiki/Setting-Up-Your-Environment-(Engine))
-* [Debugging the Engine](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine)
+* [Setting Up Your Environment](Setting-Up-Your-Environment-(Engine))
 
 ### For Game Developers
 
@@ -13,17 +12,10 @@ See our [readme.io page](http://dash.circularstudios.com/).
 
 ### How do I start contributing?
 
-* [Coding Standards](https://github.com/Circular-Studios/Dash/wiki/Coding-Standards)
-* [Git workflow](https://github.com/Circular-Studios/Dash/wiki/Development-Workflow) (also [this one](http://nvie.com/posts/a-successful-git-branching-model/) and [this one](https://github.com/TryGhost/Ghost/wiki/Git-workflow))
-* Design Philosophy ([example](https://github.com/TryGhost/Ghost/wiki/Tech-architecture-vision))
-* [Other Practices](https://github.com/Circular-Studios/Dash/wiki/Development-Workflow)
+* [Coding Standards](Coding-Standards)
 
 ### Developer Resources
 
-* [Rendering Resources](https://github.com/Circular-Studios/Dash/wiki/Rendering-Resources)
-* [Deferred Rendering Intro](https://github.com/Circular-Studios/Dash/wiki/Deferred-Rendering-Basics)
-* [Concurrency Reading List](https://github.com/Circular-Studios/Dash/wiki/Concurrency-Reading-List)
-
-### Other important information about the engine
-
-* [Misc.](https://github.com/Circular-Studios/Dash/wiki/Misc.)
+* [Rendering Resources](Rendering-Resources)
+* [Deferred Rendering Intro](Deferred-Rendering-Basics)
+* [Concurrency Reading List](Concurrency-Reading-List)
