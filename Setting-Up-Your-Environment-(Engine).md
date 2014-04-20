@@ -1,10 +1,10 @@
 ### Prerequisites
 
 * [dmd 2.065.0](http://dlang.org/download.html) (This installer includes VisualD)
-* [VisualD](http://rainers.github.io/visuald/visuald/StartPage.html) (If you plan to use Visual Studio and did not install it with the dmd installer)
 * [dub](http://code.dlang.org/download)
 * A command prompt ([cmder](http://bliker.github.io/cmder/) is a good terminal for Windows)
 * [git](http://git-scm.com/)
+* [OPTIONAL] [VisualD](http://rainers.github.io/visuald/visuald/StartPage.html)
 
 ### Setting up the Environment
 1. Clone this repository. Cloning with command line? Run `git submodule update --init` after cloning.
@@ -14,7 +14,8 @@
 5. To run the game, from the command prompt, run `dub`.
 6. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
 
-If you are running Linux:
+**Linux Users**
+
 * Manually install the X11 binding with `dub fetch x11`. X11 bindings are mandatory but can't be enabled by default for now due to dub-related issues.
 * Using your distro's package manager, install `libfreeimage-dev` and `libjpeg62-dev`.
 
