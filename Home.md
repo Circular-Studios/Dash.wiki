@@ -9,12 +9,7 @@
 
 ### For Game Developers
 
-* Starting a game
-* Debugging a game
-* Example art workflow
-* Example programming workflow
-* Using networking in a game
-* API Documentation
+See our [readme.io page](dash.circularstudios.com).
 
 ### How do I start contributing?
 
