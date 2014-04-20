@@ -6,7 +6,7 @@ The first, just terrible version of the engine. It was used for building a simpl
 
 Boasts a host of new features, such as a usable UI, dynamic object loading, and a (pseudo) maintainable architecture. Colden brought Daniel Jost onto the project, who developed a painfully simple (and broken) pinball game using the engine.
 
-### [Project 192](https://github.com/ColdenCullen/Project-192) (Fall 2013)
+### [Project 192 (Graphos v3.0)](https://github.com/ColdenCullen/Project-192) (Fall 2013)
 
 192 saw double the programmers (two became four), and it is now notorious for us making a game from scratch to use for our final submission in about 10 manhours. It stands as a great testament to the power of the engine and the ability to use scripts to quickly add gameplay.
 
