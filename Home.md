@@ -8,14 +8,11 @@
 
 * [CONTRIBUTING.md](https://github.com/Circular-Studios/Dash/blob/develop/CONTRIBUTING.md)
 * [Setting Up Your Environment](Setting-Up-Your-Environment-(Engine))
+* [Coding Standards](Coding-Standards)
 
 ### For Game Developers
 
 * [readme.io documentation](http://dash.circularstudios.com/)
-
-### How do I start contributing?
-
-* [Coding Standards](Coding-Standards)
 
 ### Developer Resources
 
