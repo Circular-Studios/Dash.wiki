@@ -4,8 +4,9 @@
 * [Planned Features](Planned-Features)
 * [Engine History](Engine-History)
 
-### Quick Start
+### For Engine Developers
 
+* [CONTRIBUTING.md](https://github.com/Circular-Studios/Dash/blob/develop/CONTRIBUTING.md)
 * [Setting Up Your Environment](Setting-Up-Your-Environment-(Engine))
 
 ### For Game Developers
