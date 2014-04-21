@@ -12,7 +12,7 @@
 3. Clone the [Sample Game](https://github.com/Circular-Studios/Sample-Dash-Game).
 4. Open your command prompt to the `Sample-Dash-Game` folder.
 5. To run the game, from the command prompt, run `dub`.
-6. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
+6. To run the game through an IDE, either open the `dub.json` file with [Mono-D](http://mono-d.alexanderbothe.com/), or use `dub generate` to make a project file.
 
 **Linux Users**
 
