@@ -11,6 +11,8 @@ The following features are presented alphabetically. This list is not exhaustive
 
 ## Animation
 
+We have a nearly completed animation system in the engine already. Interfacing the animation to game programmers is the last hurdle beyond bug fixes.
+
 * Script controls
     * Play/Pause/Reset
     * Jump to frame
