@@ -7,7 +7,7 @@
 ### For Engine Developers
 
 * [CONTRIBUTING.md](https://github.com/Circular-Studios/Dash/blob/develop/CONTRIBUTING.md)
-* [Setting Up Your Environment](Setting-Up-Your-Environment-(Engine))
+* [Setting Up Your Environment](Setting-Up-Your-Environment)
 * [Coding Standards](Coding-Standards)
 
 ### For Game Developers
