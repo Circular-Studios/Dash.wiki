@@ -31,6 +31,7 @@ dub fetch --local derelict-fi --version=~master
 dub fetch --local derelict-assimp3 --version=~master
 dub fetch --local dyaml --version=~master
 dub fetch --local gl3n-shared --version=~master
+dub fetch --local dlogg --version=1.3.0
 ```
 5. From the command prompt window you will be using, run `/path/to/D/dmd2vars.bat`.
 6. Open your command prompt to the `Sample-Dash-Game` folder.
