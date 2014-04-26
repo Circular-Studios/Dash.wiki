@@ -44,7 +44,12 @@ Our team has previous experience with [Bullet Physics](http://bulletphysics.org/
 
 ## Scripting
 
-Dash should support "any" scripting language for game development via an interface to interact with the engine. Currently you write scripts in D, but Python and Javascript are good candidates for support.
+Dash should support "any" scripting language for game development via an interface to interact with the engine. Currently you write scripts in D, the following are languages we could add support for.
+
+* [Croc](https://github.com/JarrettBillingsley/Croc)
+* [Python](https://www.python.org/)
+* [Lua](http://www.lua.org/)
+* [Javascript](https://code.google.com/p/v8/)
 
 ## UI
 
