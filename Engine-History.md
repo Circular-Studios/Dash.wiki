@@ -1,6 +1,6 @@
 ### Graphos v1.0
 
-{<1>}![Graphos logo](https://github.com/ColdenCullen/dsa-pinball/raw/master/Graphos/Logo/Logo.png)
+![Graphos logo](https://github.com/ColdenCullen/dsa-pinball/raw/master/Graphos/Logo/Logo.png)
 
 #### Time Period: Fall 2012
 #### Team members: [Colden Cullen](https://github.com/ColdenCullen)
@@ -29,7 +29,7 @@ However, not all was well. The engine was becoming bloated with combined DirectX
 
 ### [Dash](https://github.com/Circular-Studios/Dash)
 
-{<2>}![Dash logo](https://cloud.githubusercontent.com/assets/512416/2726786/6618d624-c5c2-11e3-9049-23637e5a1739.png)
+![Dash logo](https://cloud.githubusercontent.com/assets/512416/2726786/6618d624-c5c2-11e3-9049-23637e5a1739.png)
 
 #### Time Period: December 2013 - Present
 #### Team members: [Colden Cullen](https://github.com/ColdenCullen), [Brandon Littell](https://github.com/BrandonLittell), [Eric Christenson](https://github.com/ericchristenson), [Tyler Wozniak](https://github.com/zeDoctor), [Sean Brennan](https://github.com/ScrappyOrc), [Timothy Reynolds](https://github.com/tmr9209)
