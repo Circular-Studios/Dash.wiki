@@ -34,8 +34,6 @@ However, not all was well. The engine was becoming bloated with combined DirectX
 #### Time Period: December 2013 - Present
 #### Team members: [Colden Cullen](https://github.com/ColdenCullen), [Brandon Littell](https://github.com/BrandonLittell), [Eric Christenson](https://github.com/ericchristenson), [Tyler Wozniak](https://github.com/zeDoctor), [Sean Brennan](https://github.com/ScrappyOrc), [Timothy Reynolds](https://github.com/tmr9209)
 
-Contrary to the links above, this was the first one that was open.
-
 As the Project 192 team approached the end of the Fall 2013 semester there were mixed feelings about the engine. On the one hand we were happy with our accomplishments, but there were serious concerns around maintainability and scalability.
 
 Colden and Eric drew the [D language](http://dlang.org/) out of a hat for a CS course during the fall. They began falling in love, and they were excited to sell Brandon and I on using it to do a full rewrite using D. A rewrite would also rid the engine of the bloat that had been building up over the last year and give a renewed focus on what the engine could be.
