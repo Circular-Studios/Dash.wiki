@@ -1,9 +1,3 @@
-### Engine Info
-
-* [Roadmap](Roadmap)
-* [Planned Features](Planned-Features)
-* [Engine History](Engine-History)
-
 ### For Engine Developers
 
 * [CONTRIBUTING.md](https://github.com/Circular-Studios/Dash/blob/develop/CONTRIBUTING.md)
@@ -13,6 +7,12 @@
 ### For Game Developers
 
 * [readme.io documentation](http://dash.circularstudios.com/)
+
+### Engine Info
+
+* [Roadmap](Roadmap)
+* [Planned Features](Planned-Features)
+* [Engine History](Engine-History)
 
 ### Developer Resources
 
