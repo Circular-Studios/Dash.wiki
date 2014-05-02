@@ -30,6 +30,10 @@ We have a nearly completed animation system in the engine already. Interfacing t
 * Draw immediate
 * Environment probes
 
+## Hot-swap scripts
+
+This is a moonshot idea. We would love to be able to live-reload scripts without restarting the engine.
+
 ## Particles 
 
 We have no current plans to integrate a particle system, but it is something we would like to look into.
