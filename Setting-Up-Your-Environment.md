@@ -38,7 +38,7 @@ dub fetch --local dlogg --version=1.3.0
 7. To run the game, from the command prompt, run `dub`.
 8. To debug the game or engine, see [the article on debugging](https://github.com/Circular-Studios/Dash/wiki/Debugging-the-Engine).
 
-### Setting up Environment Variables ( Not RIT IGM labs )
+### Setting up Environment Variables
 
 In order to run dub and dmd, you need certain environment variables set. To use various IDEs, such as Xamarin/MonoD, you'll need these variables set on a global scale. If you are on a computer that doesn't reset overnight, you can make sure these variables are permanently set.  Steps:
 
