@@ -27,7 +27,6 @@ We have a nearly completed animation system in the engine already. Interfacing t
 * Interchangeable pipelines
     * Physically based rendering
     * Forward rendering
-* Draw immediate
 * Environment probes
 
 ## Hot-swap scripts
