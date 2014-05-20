@@ -114,7 +114,7 @@ void func( void );
 In multi-word function names each word starts with an upper case, except for the first one.
 
 ```
-void fhisFunctionDoesSomething( void );
+void thisFunctionDoesSomething( void );
 ```
 
 ##### Variables
@@ -207,7 +207,7 @@ Class methods have the same naming convention as functions.
 ```
 class Vector3
 {
-	float		Length( void ) const;
+	float		length( void ) const;
 }
 ```
 
