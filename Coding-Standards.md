@@ -142,7 +142,7 @@ struct RenderEntity;
 Aliased types use the same naming convention.
 
 ```
-alias FileHandle int;
+alias FileHandle = int;
 ```
 
 ##### Enums
