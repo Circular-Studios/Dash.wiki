@@ -33,7 +33,7 @@ However, not all was well. The engine was becoming bloated with combined DirectX
 
 #### Time Period: December 2013 - Present
 #### Team members (Spring 2014): [Colden Cullen](https://github.com/ColdenCullen), [Brandon Littell](https://github.com/BrandonLittell), [Eric Christenson](https://github.com/ericchristenson), [Tyler Wozniak](https://github.com/zeDoctor), [Sean Brennan](https://github.com/ScrappyOrc), [Timothy Reynolds](https://github.com/tmr9209)
-#### Team members (Fall 2014): [Colden Cullen](https://github.com/ColdenCullen), [Brandon Littell](https://github.com/BrandonLittell), [Sean Brennan](https://github.com/ScrappyOrc), [Timothy Reynolds](https://github.com/tmr9209), [Jim Arnold](https://github.com/arnoldj149), [Derin Yarsuvat](https://github.com/Berulacks)
+#### Team members (Fall 2014): [Colden Cullen](https://github.com/ColdenCullen), [Daniel Jost](https://github.com/PxlBuzzard), [Brandon Littell](https://github.com/BrandonLittell), [Sean Brennan](https://github.com/ScrappyOrc), [Timothy Reynolds](https://github.com/tmr9209), [Jim Arnold](https://github.com/arnoldj149), [Derin Yarsuvat](https://github.com/Berulacks)
 
 As the Project 192 team approached the end of the Fall 2013 semester there were mixed feelings about the engine. On the one hand we were happy with our accomplishments, but there were serious concerns around maintainability and scalability.
 
