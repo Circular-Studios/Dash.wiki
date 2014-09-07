@@ -8,7 +8,7 @@
 
 ### Setting up the Environment
 1. Clone this repository. Cloning with command line? Run `git submodule update --init` after cloning.
-2. From inside the Dash folder, run `dub add-local . ~master` from cmd.
+2. From inside the Dash folder, run `dub add-local . "~master"` from cmd.
 3. Clone the [Sample Game](https://github.com/Circular-Studios/Sample-Dash-Game).
 4. Open your command prompt to the `Sample-Dash-Game` folder.
 5. To run the game, from the command prompt, run `dub`.
@@ -21,16 +21,16 @@
 
 ### Setting up the Environment (in the RIT IGM labs)
 1. Clone this repository. Cloning with command line? Run `git submodule update --init` after cloning.
-2. From inside the Dash folder, run `dub add-local . ~master` from cmd.
+2. From inside the Dash folder, run `dub add-local . "~master"` from cmd.
 3. Clone the [Sample Game](https://github.com/Circular-Studios/Sample-Dash-Game).
 4. If on Windows, run the following commands:
 ```
 dub fetch --local derelict-util --version=1.0.0
-dub fetch --local derelict-gl3 --version=~master
-dub fetch --local derelict-fi --version=~master
-dub fetch --local derelict-assimp3 --version=~master
-dub fetch --local dyaml --version=~master
-dub fetch --local gl3n-shared --version=~master
+dub fetch --local derelict-gl3 --version="~master"
+dub fetch --local derelict-fi --version="~master"
+dub fetch --local derelict-assimp3 --version="~master"
+dub fetch --local dyaml --version="~master"
+dub fetch --local gl3n-shared --version="~master"
 dub fetch --local dlogg --version=1.3.0
 ```
 5. From the command prompt window you will be using, run `/path/to/D/dmd2vars.bat`.
