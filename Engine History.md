@@ -1,4 +1,4 @@
-### Graphos v1.0
+## Graphos v1.0
 
 ![Graphos logo](https://github.com/ColdenCullen/dsa-pinball/raw/master/Graphos/Logo/Logo.png)
 
@@ -7,7 +7,7 @@
 
 The first, rough version of the engine. An Intro to C++ class required Colden to create a game, so he went the extra mile to build an engine. It was used by [Danny Shumway](https://github.com/danshumway) to build a simple 2D game that was a cross between chess and checkers ("Cheskers", as it became known).
 
-### [Graphos v2.0](https://github.com/ColdenCullen/graphos-v2) 
+## [Graphos v2.0](https://github.com/ColdenCullen/graphos-v2) 
 
 #### Time Period: Spring 2013
 #### Team members: [Colden Cullen](https://github.com/ColdenCullen), [Daniel Jost](https://github.com/PxlBuzzard)
@@ -16,7 +16,7 @@ This rewrite of Graphos brought a bevy of new features, such as a usable UI, dyn
 
 Colden brought Daniel Jost onto the project, who developed a painfully simple (and broken) pinball game using the engine. As it turns out, writing your own 3D physics system is a large undertaking.
 
-### [Project 192 (Graphos v3.0)](https://github.com/ColdenCullen/Project-192)
+## [Project 192 (Graphos v3.0)](https://github.com/ColdenCullen/Project-192)
 
 #### Time Period: Fall 2013
 #### Team members: [Colden Cullen](https://github.com/ColdenCullen), [Daniel Jost](https://github.com/PxlBuzzard), [Brandon Littell](https://github.com/BrandonLittell), [Eric Christenson](https://github.com/ericchristenson)
@@ -27,7 +27,7 @@ Project 192 is now infamous for us making a game from scratch to use for our fin
 
 However, not all was well. The engine was becoming bloated with combined DirectX / OpenGL support and [V8](https://code.google.com/p/v8/) for scripting. C++ was giving us headaches. Daniel wanted to return to making games using the engine we built, and from our discussions about the future Dash was born.
 
-### [Dash](https://github.com/Circular-Studios/Dash)
+## [Dash](https://github.com/Circular-Studios/Dash)
 
 ![Dash logo](https://cloud.githubusercontent.com/assets/512416/2726786/6618d624-c5c2-11e3-9049-23637e5a1739.png)
 
