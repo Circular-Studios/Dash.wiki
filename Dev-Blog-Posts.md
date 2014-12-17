@@ -44,6 +44,8 @@ Tim - https://gist.github.com/tmr9209/f098599bc89a0421837a
 
 Why Dash is cool.
 
+-------
+
 Mclean - http://thatdevmclean.wordpress.com/2014/09/23/everything-changes/
 
 Good summary of game design changes this semester.
