@@ -7,7 +7,7 @@
 * [OPTIONAL] [VisualD](http://rainers.github.io/visuald/visuald/StartPage.html)
 
 ### Setting up the Environment
-1. Clone this repository. Cloning with command line? Run `git submodule update --init` after cloning.
+1. Clone this repository.
 2. From inside the Dash folder, run `dub add-local . "~master"` from cmd.
 3. Clone the [Sample Game](https://github.com/Circular-Studios/Sample-Dash-Game).
 4. Open your command prompt to the `Sample-Dash-Game` folder.
